@@ -11,14 +11,22 @@
 
 **TrustCheck** helps you find out whether your email address, username or domain appears in a data breach. Review the source of each match and decide which accounts to secure first.
 
-## Developer SDKs
+## Developer tools
 
-Build a weekly breach digest, check service status or bring TrustCheck announcements into your dashboard. Each SDK includes a command-line tool and working examples. No API key is needed for public data.
+Explore the public breach catalog, check service status or follow product updates. Start with the [API examples](https://github.com/trustcheckdev/trustcheck-docs#make-a-request) or [preview a weekly report](https://github.com/trustcheckdev/trustcheck-digest/blob/main/examples/report.md). No API key needed.
 
 <p align="center">
-  <a href="https://github.com/trustcheckdev/trustcheck-py"><img src="./assets/py.svg" width="32%" alt="Python — trustcheck-py"></a>
-  <a href="https://github.com/trustcheckdev/trustcheck-go"><img src="./assets/go.svg" width="32%" alt="Go — trustcheck-go"></a>
-  <a href="https://github.com/trustcheckdev/trustcheck-js"><img src="./assets/js.svg" width="32%" alt="TypeScript — trustcheck-js"></a>
+  <a href="https://github.com/trustcheckdev/trustcheck-docs"><img src="./assets/docs.svg" width="49%" alt="API reference — OpenAPI 3.1 and examples"></a>
+  <a href="https://github.com/trustcheckdev/trustcheck-digest"><img src="./assets/digest.svg" width="49%" alt="Weekly digest — Markdown and Atom"></a>
+</p>
+
+### SDKs and command-line tools
+
+<p align="center">
+  <a href="https://github.com/trustcheckdev/trustcheck-py"><img src="./assets/py.svg" width="23%" alt="Python — trustcheck-py"></a>
+  <a href="https://github.com/trustcheckdev/trustcheck-go"><img src="./assets/go.svg" width="23%" alt="Go — trustcheck-go"></a>
+  <a href="https://github.com/trustcheckdev/trustcheck-js"><img src="./assets/js.svg" width="23%" alt="TypeScript — trustcheck-js"></a>
+  <a href="https://github.com/trustcheckdev/trustcheck-php"><img src="./assets/php.svg" width="23%" alt="PHP — trustcheck-php"></a>
 </p>
 
 ## Team
